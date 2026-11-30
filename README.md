@@ -17,10 +17,9 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 
 📸 Docsify Open Publishing Screenshots
 ---
-<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Open Education Essentials guide home with its cover, the guide's details, a Start Reading button and section cards" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Section overview with Learning Objectives, and the guide's sections and search in the sidebar" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
-<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Reading page with an Open Educational Resource callout, headings and a table of the 5Rs" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Reading page with a table of the six Creative Commons licenses and the license icons" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
+<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Open Education Essentials guide home with its cover, the guide's details, a Start Reading button and section cards" src="screenshots/screenshot.webp"></picture></a>
 
-_Docsify Open Publishing Starter Kit – the guide home and a section overview (top), and two reading pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
+_Docsify Open Publishing Starter Kit – the home page of its example guide. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
 
 ![ Docsify Open Publishing Starter Kit - A reading page](screenshot-reading.png)
 _Figure 2. A reading page, with search in the sidebar._
