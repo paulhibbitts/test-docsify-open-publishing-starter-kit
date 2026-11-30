@@ -24,6 +24,7 @@
 * The home page has the Use this Template button and Project Info links, and no About This Guide section
 * Section card titles stay out of search results
 * Section 2's opening paragraph is no longer joined to its last learning objective
+* Embedly cards follow the site's light or dark setting (Light, Auto or Dark), instead of always showing light
 
 **Bugfix:**
 * Cards in a list are the same height in each row, even when one has fewer parts (such as no subtitle)
