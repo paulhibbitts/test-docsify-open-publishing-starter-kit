@@ -17,8 +17,8 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 
 📸 Docsify Open Publishing Screenshots
 ---
-![ Docsify Open Publishing Starter Kit](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/smartmockups_lzlzt08w.png)
-_Figure 1. The original version of the Docsify Open Publishing Starter Kit, before its example guide. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
+![ Docsify Open Publishing Starter Kit](screenshot.png)
+_Figure 1. Docsify Open Publishing Starter Kit, with its example guide. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
 
 📚 The Example Guide
 ---
