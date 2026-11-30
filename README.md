@@ -20,6 +20,9 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 ![ Docsify Open Publishing Starter Kit](screenshot.png)
 _Figure 1. Docsify Open Publishing Starter Kit, with its example guide. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
 
+![ Docsify Open Publishing Starter Kit - A reading page](screenshot-reading.png)
+_Figure 2. A reading page, with search in the sidebar._
+
 📚 The Example Guide
 ---
 - `docs/home.md` – the guide's home page: its cover, Start Reading button and a card for each section
