@@ -5,6 +5,7 @@
 
 **Improved:**
 * Buttons have white text in dark mode too, so they meet WCAG AA contrast
+* The example guide's Applying a License section explains the footer, in place of steps for another platform
 
 ## [v2.3.4](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.4)
 ### 12/05/2026
