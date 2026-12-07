@@ -33,7 +33,7 @@ If you want to ensure that adaptations are always shared under the same terms, *
 To show your license at the bottom of every page, put a line like this in `_footer.md`:
 
 ```
-This work by Jane Smith is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+This work by Your Name is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
 Then change `var footer = false;` to `var footer = true;` in `index.html`. The footer is read from each page's own folder, so copy `_footer.md` into every section's folder too.
