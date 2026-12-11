@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.7](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.7)
+### XX/XX/2026
+
+**New:**
+* A View the Markdown option for the Edit this Page link (`editThisPageLinkTo`), opening each page's Markdown as plain text
+
 ## [v2.3.6](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.6)
 ### 12/09/2026
 
