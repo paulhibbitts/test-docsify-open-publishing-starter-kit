@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.9](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.9)
+### XX/XX/2026
+
+**New:**
+* The Edit this Page link can go to the repository itself instead (`editThisPageLinkTo = 'repo'`), with a folder emoji – one link on every page to the guide's files
+
 ## [v2.3.8](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.8)
 ### XX/XX/2026
 
