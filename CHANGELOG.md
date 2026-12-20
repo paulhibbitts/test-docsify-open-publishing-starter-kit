@@ -8,6 +8,7 @@
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
 
 **Improved:**
+* Pages embedded in an LMS also keep their light link colours, with the dark colour examples in theme.css and custom.css now set to skip them
 * Pages embedded in an LMS (`?embedded=true`) are light, as most LMSs are, even when the site follows each reader's light or dark setting – add `&dark-mode=auto` for an LMS with a dark mode
 * A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon
 * In a list of one card per row, a label such as Section 1 shows just below an icon title
